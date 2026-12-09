@@ -1,0 +1,104 @@
+/* Tiendita · páginas de soporte y privacidad. Misma paleta pastel que la app (Theme en HUDView/AvatarBadge). */
+:root {
+  --cream: #FFFBF2;
+  --ink: #5B5367;
+  --deep-ink: #36303F;
+  --lawn: #D6F2C9;
+  --mint: #7CCDB5;
+  --coral: #F28B82;
+  --butter: #FFE9A6;
+  --lavender: #CDB7F2;
+  --peach: #FFCFA8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--cream) 0%, var(--lawn) 100%) fixed;
+  color: var(--deep-ink);
+  font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 20px 32px;
+}
+
+.hero { text-align: center; margin-bottom: 28px; }
+
+.badge {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: var(--coral);
+  color: var(--deep-ink);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+h1 { margin: 0 0 8px; font-size: clamp(2rem, 6vw, 2.8rem); font-weight: 900; color: var(--ink); }
+h2 { margin: 0 0 10px; font-size: 1.3rem; font-weight: 800; }
+h3 { margin: 18px 0 4px; font-size: 1.05rem; font-weight: 800; }
+.lead { margin: 0 auto; max-width: 34em; font-size: 1.1rem; }
+.meta { margin: 10px 0 0; font-size: 0.9rem; color: var(--ink); }
+
+.card {
+  margin: 0 0 18px;
+  padding: 22px 24px;
+  border-radius: 24px;
+  background: var(--cream);
+  box-shadow: 0 4px 0 rgba(91, 83, 103, 0.12);
+}
+.card.mint { background: #E5F6EF; }
+.card.lavender { background: #F1EAFC; }
+.card.peach { background: #FFF0E3; }
+.card.butter { background: #FFF6D8; }
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+
+ul { margin: 0; padding-left: 1.2em; }
+li { margin: 0 0 8px; }
+
+ul.checks { list-style: none; padding-left: 0; }
+ul.checks li { position: relative; padding-left: 32px; }
+ul.checks li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0.05em;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--mint);
+  color: var(--deep-ink);
+  font-weight: 900;
+  font-size: 0.8rem;
+  line-height: 22px;
+  text-align: center;
+}
+
+a { color: var(--deep-ink); text-decoration-color: var(--coral); text-underline-offset: 3px; text-decoration-thickness: 2px; }
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: var(--coral);
+  box-shadow: 0 4px 0 rgba(242, 139, 130, 0.5);
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.contact { text-align: center; }
+
+footer { margin-top: 28px; text-align: center; font-size: 0.9rem; color: var(--ink); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .button { transition: transform 0.15s ease; }
+  .button:hover { transform: translateY(-2px); }
+}
