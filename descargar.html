@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiendita Granja · Gratis en la App Store</title>
+<meta name="description" content="Atiende tu granja, tu cafetería y tu florería a tu ritmo. Colorea y arma tu Álbum. Sin anuncios, sin compras y sin internet. Gratis para iPhone y iPad.">
+<link rel="canonical" href="https://jesanchezfuturite.github.io/tiendita-legal/descargar.html">
+<link rel="alternate" hreflang="en" href="https://jesanchezfuturite.github.io/tiendita-legal/app.html">
+<meta name="apple-itunes-app" content="app-id=6843431076">
+
+<!-- Vista previa al compartir (WhatsApp, Instagram, Reddit, iMessage, X). -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tiendita Granja">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Tiendita Granja · Tres tiendas, cero prisas">
+<meta property="og:description" content="Un juego tranquilo para iPhone y iPad: granja, cafetería y florería. Sin anuncios, sin compras y sin internet. Gratis en la App Store.">
+<meta property="og:url" content="https://jesanchezfuturite.github.io/tiendita-legal/descargar.html">
+<meta property="og:image" content="https://jesanchezfuturite.github.io/tiendita-legal/og-descargar.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tiendita Granja: tres capturas del juego en tonos pastel, con la granja, la cafetería y el libro para colorear.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tiendita Granja · Tres tiendas, cero prisas">
+<meta name="twitter:description" content="Un juego tranquilo para iPhone y iPad. Sin anuncios, sin compras y sin internet. Gratis en la App Store.">
+<meta name="twitter:image" content="https://jesanchezfuturite.github.io/tiendita-legal/og-descargar.jpg">
+
+<!--
+  Redirección instantánea a la App Store. Va por JavaScript y no por <meta refresh> a propósito: los robots que arman
+  la vista previa (WhatsApp, Reddit, Instagram) no ejecutan scripts, así que leen las etiquetas de arriba en vez de
+  seguir la redirección y quedarse con la tarjeta genérica de Apple.
+
+  Medición sin rastreadores: «descargar.html?c=ig_bio» manda el nombre de la campaña a App Store Connect
+  (App Analytics → Fuentes → Campañas) cuando PROVIDER_ID tiene el identificador del proveedor. Sin él, el enlace
+  funciona igual y las visitas se ven en «Referente web» como jesanchezfuturite.github.io.
+-->
+<script>
+(function () {
+  var APP_URL = "https://apps.apple.com/app/id6843431076";
+  var PROVIDER_ID = "";
+  var campaign = new URLSearchParams(location.search).get("c") || "";
+  var url = APP_URL;
+  if (PROVIDER_ID && /^[A-Za-z0-9_.-]{1,40}$/.test(campaign)) {
+    url += "?pt=" + PROVIDER_ID + "&ct=" + campaign + "&mt=8";
+  }
+  location.replace(url);
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+<style>
+  .get { text-align: center; padding-top: 12vh; }
+  .get img { width: 132px; height: 132px; border-radius: 30px; box-shadow: 0 6px 0 rgba(91, 83, 103, 0.14); }
+  .get h1 { margin-top: 18px; }
+  .get .button { margin-top: 22px; font-size: 1.15rem; }
+</style>
+</head>
+<body>
+<main class="get">
+  <img src="icon.png" alt="Ícono de Tiendita: un huevito sonriente con sombrero de paja" width="132" height="132">
+  <h1>Tiendita Granja</h1>
+  <p class="lead">Tres tiendas, cero prisas. Abriendo la App Store…</p>
+  <p><a class="button" href="https://apps.apple.com/app/id6843431076">Descargar gratis en la App Store</a></p>
+  <p class="meta">Para iPhone y iPad · Sin anuncios · Sin compras · Sin internet</p>
+  <footer>
+    <a href="support.html">Soporte</a> · <a href="privacy.html">Privacidad</a>
+  </footer>
+</main>
+</body>
+</html>
